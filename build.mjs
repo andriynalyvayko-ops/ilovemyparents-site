@@ -614,9 +614,9 @@ ${footer}
 );
 
 // ------------------------------------------------------------------- home
-const homeTitle = 'I Love My Parents: Daily Check-In App for Elderly Parents';
+const homeTitle = 'Family Caregiver App: Daily Check-In for Aging Parents';
 const homeDescription =
-  'One tap from your parents each morning and the whole family knows they are OK. Pill reminders, "Are you OK?" messages and urgent alerts.';
+  'A family caregiver app for aging parents: one tap from them each morning and the whole family knows they are OK. Pill reminders and urgent alerts too.';
 const home = localise(fill(template('home'), { blog_cards: smallCards(articles.slice(0, 3)) }), 'home');
 const homeQuestions = [...home.matchAll(/<details[^>]*>\s*<summary[^>]*>([\s\S]*?)<\/summary>([\s\S]*?)<\/details>/g)].map((found) => ({
   '@type': 'Question',

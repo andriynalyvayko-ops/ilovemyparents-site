@@ -12,7 +12,7 @@ read_minutes: 5
 featured: false
 card_title: "The best caregiver apps for families, sorted by the job they do"
 card_summary: "The best caregiver apps for families, sorted by the job they do: updates, coordination, medicines and daily check-ins."
-keywords: "caregiver app, family caregiver app, elderly care app, caregiver communication app, caregiver app download, mobile caregiver app"
+keywords: "best caregiver apps, best caregiver apps for families, caregiver apps for families, family caregiver apps, free caregiver apps, elderly care app"
 og_image: "/og/caregiver-apps-for-families.png"
 faq:
   - question: "What is the best app for family caregivers?"
