@@ -6,6 +6,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Every morning, so articles dated today go live on their own (05:17 UTC is about 7-8am in Kyiv).
+  schedule:
+    - cron: '17 5 * * *'
 
 permissions:
   contents: read

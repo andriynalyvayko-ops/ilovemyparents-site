@@ -12,7 +12,7 @@ read_minutes: 4
 featured: false
 card_title: "8 things not to say to your aging parents, and what to say instead"
 card_summary: "Eight well-meant phrases that make aging parents dig in, and what to say instead."
-keywords: "8 things not to say to your aging parents, things not to say to aging parents, how to deal with aging parents, coping with aging parents, how to talk to aging parents"
+keywords: "8 things not to say to your aging parents, things not to say to aging parents, how to deal with aging parents, coping with aging parents"
 og_image: "/og/things-not-to-say-to-aging-parents.png"
 faq:
   - question: "How do I talk to my aging parents without sounding bossy?"

@@ -310,6 +310,24 @@ function specialBlock(name, values, article) {
   throw new Error(`${article}: unknown block {{${name}}}`);
 }
 
+// Scheduled publishing: an article whose date is after today (Kyiv time) stays off the site
+// until that morning. The daily run in .github/workflows/deploy.yml publishes it.
+const TODAY = process.env.PUBLISH_DATE || new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Kyiv' }).format(new Date());
+const scheduled = new Set(
+  readdirSync(join(root, 'content', 'articles'))
+    .filter((file) => file.endsWith('.md'))
+    .filter((file) => {
+      const head = read('content', 'articles', file).match(/^date:\s*"?(\d{4}-\d{2}-\d{2})/m);
+      return head && head[1] > TODAY;
+    })
+    .map((file) => file.replace(/\.md$/, '')),
+);
+// A link to an article that is not out yet becomes plain text, so no page links to a 404.
+const unlinkScheduled = (html) =>
+  html.replace(/<a href="\/blog\/([a-z0-9-]+)\/(?:#[^"]*)?"[^>]*>([\s\S]*?)<\/a>/g, (whole, slug, text) =>
+    scheduled.has(slug) ? text : whole,
+  );
+
 function renderBody(text, article) {
   const blocks = [];
   const source = text.replace(/^\{\{(\w+)((?:\s+\w+="[^"]*")*)\s*\}\}[ \t]*$/gm, (_, name, rest) => {
@@ -321,7 +339,7 @@ function renderBody(text, article) {
   const html = markdown.parse(source);
   const broken = html.match(/\{\{[^}]{0,80}/);
   if (broken) throw new Error(`${article}: a special block is not written correctly: ${broken[0]}…`);
-  return html.replace(/<!--block:(\d+)-->/g, (_, index) => blocks[Number(index)]);
+  return unlinkScheduled(html.replace(/<!--block:(\d+)-->/g, (_, index) => blocks[Number(index)]));
 }
 
 const articles = readdirSync(join(root, 'content', 'articles'))
@@ -356,8 +374,8 @@ const articles = readdirSync(join(root, 'content', 'articles'))
       order: fields.order ?? 999,
     };
   })
-  .filter((article) => !article.draft)
-  .sort((a, b) => a.order - b.order || b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+  .filter((article) => !article.draft && article.date <= TODAY)
+  .sort((a, b) => b.date.localeCompare(a.date) || a.order - b.order || a.title.localeCompare(b.title));
 
 const cardValues = (article) => ({
   url: article.url,
@@ -385,7 +403,7 @@ for (const article of articles) {
   const published = `${article.date}T09:00:00+00:00`;
   const modified = `${article.updated}T09:00:00+00:00`;
   const image = `${ORIGIN}${article.image}`;
-  const answers = article.faq.map((item) => ({ question: item.question, answer: markdown.parseInline(item.answer) }));
+  const answers = article.faq.map((item) => ({ question: item.question, answer: unlinkScheduled(markdown.parseInline(item.answer)) }));
   const graph = [
     {
       '@type': 'BlogPosting',
