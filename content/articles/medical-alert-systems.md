@@ -1,17 +1,17 @@
 ---
-title: "Medical alert systems: how they work, what they cost and the alternatives"
+title: "Best medical alert systems for seniors: costs, how they work and the alternatives"
 slug: "medical-alert-systems"
-seo_title: "Medical Alert Systems: Costs, How They Work and Alternatives"
-description: "How medical alert systems for seniors work, what they cost each month, the main brands compared, and alternatives like smartwatches and check-in apps."
+seo_title: "Best Medical Alert Systems for Seniors: Costs and Alternatives"
+description: "The best medical alert systems for seniors compared: monthly costs, fall detection, the main brands, and alternatives like smartwatches and check-in apps."
 lead: "A medical alert system puts help one button away. But it costs a monthly fee, only works if it is worn, and is not the only option. Here is how they work, what they cost and what else families use."
 topic: "Safety at home"
 date: "2026-12-01"
 updated: "2026-12-01"
 order: 9
 featured: false
-card_title: "Medical alert systems: costs, how they work and the alternatives"
+card_title: "Best medical alert systems for seniors: costs and alternatives"
 card_summary: "Monthly costs, the main brands compared, and what else families use: smartwatches, sensors and daily check-ins."
-keywords: "medical alert systems, medical alert system for seniors, best medical alert systems, medical alert system cost, medical alert alternatives, medical alert without monthly fee, life alert alternative"
+keywords: "best medical alert system, best medical alert system for seniors, medical alert systems, medical alert system reviews, medical alert system for seniors, best medical alert systems, medical alert system cost, medical alert alternatives, medical alert without monthly fee, life alert alternative"
 og_image: "/og/medical-alert-systems.png"
 faq:
   - question: "How much does a medical alert system cost?"
