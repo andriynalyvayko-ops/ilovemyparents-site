@@ -26,7 +26,7 @@ faq:
     answer: "Mobile versions do. They use a cellular network and GPS, so your parent can press the button in the garden, the shop or the car. In-home versions only work within range of the base station."
 ---
 
-{{download file="/downloads/checklist-for-elderly-parent-living-alone.pdf" label="Free download" title="Living alone safety checklist (PDF)" text="Before you buy any device, go through the home with this two-page checklist. It covers falls, the bathroom, daily contact and emergencies." button="Download the checklist"}}
+{{download file="/downloads/medical-alert-system-buyers-checklist.pdf" label="Free download" title="Medical alert system buyer's checklist (PDF)" text="The questions to ask every provider, a table to compare up to three options side by side, and the alternatives worth knowing. Two pages, no sign-up." button="Download the checklist"}}
 
 Medical alert systems have been around for decades, and for good reason. When an older person falls and cannot get up, the hardest part is often not the fall itself but how long it takes for anyone to know. A medical alert system shortens that time to the press of a button.
 
@@ -140,3 +140,5 @@ For a wider comparison that includes cameras, see our guide to [elderly monitori
 Whatever you choose, make the home safer first. Grab bars, good lighting and no loose rugs prevent the falls that devices only report. Our [checklist for an elderly parent living alone](/blog/checklist-for-elderly-parent-living-alone/) goes through it room by room.
 
 > **Please note.** Prices and features in this article come from published reviews and providers' own information at the time of writing, and they change often. We make I Love My Parents, a daily check-in app, and have no commercial relationship with any medical alert brand listed here.
+
+{{download file="/downloads/medical-alert-system-buyers-checklist.pdf" label="Free download" title="Medical alert system buyer's checklist (PDF)" text="The questions to ask every provider, a table to compare up to three options side by side, and the alternatives worth knowing. Two pages, no sign-up." button="Download the checklist"}}
