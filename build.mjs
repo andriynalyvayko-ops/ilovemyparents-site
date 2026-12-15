@@ -170,7 +170,8 @@ function localise(html, name) {
   );
   result = result.replace(/<a href="#"([^>]*)>([\s\S]*?)<\/a>/g, (whole, attrs, inner) => {
     if (inner.includes('App Store')) return `<a ${storeLink('apple')}${attrs}>${inner}</a>`;
-    if (inner.includes('Google Play')) return `<a ${storeLink('google')}${attrs}>${inner}</a>`;
+    if (inner.includes('Google Play'))
+      return `<a ${storeLink('google')}${attrs}>${settings.googlePlayUrl ? inner : inner.replace(/Get it on(\s*<\/span>)/, 'Coming soon on$1')}</a>`;
     return whole;
   });
   result = result.replace(/<img src="\/_blob\/([0-9a-f]+)"/g, (_, id) => {
@@ -773,7 +774,11 @@ plainPage({
 ${
   inStores.length
     ? `<p style="margin: 0 0 24px; color: #4A5752">I Love My Parents is free to start. Install it on your phone first, then add your parent with a 6-digit code.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">${inStores.join('\n')}</div>`
+<div style="display: flex; flex-wrap: wrap; gap: 12px">${inStores.join('\n')}</div>${
+        settings.googlePlayUrl
+          ? ''
+          : `\n<p style="margin: 24px 0 0">The Android version is coming soon. Write to <a href="mailto:${SUPPORT}?subject=Tell%20me%20when%20the%20Android%20app%20is%20out">${SUPPORT}</a> and we will email you the day it is out.</p>`
+      }`
     : `<p style="margin: 0 0 16px">I Love My Parents is not in the App Store and Google Play yet. We are finishing the first release for iPhone and Android.</p>
 <p style="margin: 0 0 16px">Write to <a href="mailto:${SUPPORT}?subject=Tell%20me%20when%20the%20app%20is%20out">${SUPPORT}</a> and we will email you the day it is out. We will use your address for that one message only.</p>
 <p style="margin: 0"><a href="/blog/" style="font-weight: 800">Read the blog while you wait</a></p>`
