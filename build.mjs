@@ -161,12 +161,21 @@ function localise(html, name) {
   let result = html;
   result = result.replace(
     /<a href="Main\.dc\.html"([^>]*)>(How it works|Plans|Support|Get the app)<\/a>/g,
-    (_, attrs, label) => `<a href="/#${sections[label]}"${attrs}>${label}</a>`,
+    (_, attrs, label) =>
+      label === 'Get the app' && settings.appStoreUrl
+        ? `<a ${storeLink('apple')}${attrs}>${label}</a>`
+        : `<a href="/#${sections[label]}"${attrs}>${label}</a>`,
   );
+  // The header button on the home page jumps to its own section; with the app
+  // in the App Store it goes straight there instead.
+  if (settings.appStoreUrl)
+    result = result.replace(/<a href="#get"([^>]*)>Get the app<\/a>/g, `<a ${storeLink('apple')}$1>Get the app</a>`);
   result = result.replaceAll('href="Main.dc.html"', 'href="/"').replaceAll('href="Blog.dc.html"', 'href="/blog/"');
   result = result.replace(
     /<a href="#"([^>]*)>Privacy policy<\/a>/g,
-    '<a href="/privacy/"$1>Privacy policy</a>\n<a href="/terms/"$1>Terms of use</a>',
+    (_, attrs) =>
+      `<a href="/privacy/"${attrs}>Privacy policy</a>\n<a href="/terms/"${attrs}>Terms of use</a>` +
+      (settings.appStoreUrl ? `\n<a ${storeLink('apple')}${attrs}>Download on the App Store</a>` : ''),
   );
   result = result.replace(/<a href="#"([^>]*)>([\s\S]*?)<\/a>/g, (whole, attrs, inner) => {
     if (inner.includes('App Store')) return `<a ${storeLink('apple')}${attrs}>${inner}</a>`;
@@ -200,6 +209,10 @@ const header = headerOnBlog
 const footer = localise(template('shell-bottom'), 'shell-bottom');
 const callToAction = localise(template('cta'), 'cta');
 
+// Safari on iPhone shows its own install banner above the page.
+const appStoreId = (settings.appStoreUrl.match(/\/id(\d+)/) || [])[1];
+const appBanner = appStoreId ? `<meta name="apple-itunes-app" content="app-id=${appStoreId}">` : '';
+
 function page({ title, head, body }) {
   return `<!doctype html>
 <html lang="en">
@@ -211,6 +224,7 @@ ${fonts}
 ${head}
 <link rel="icon" href="/favicon.png">
 <link rel="apple-touch-icon" href="/logo-512.png">
+${appBanner}
 <meta name="theme-color" content="#0B3B32">
 ${analytics}
 </head>
