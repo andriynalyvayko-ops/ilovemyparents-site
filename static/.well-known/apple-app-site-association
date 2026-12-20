@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["HJLSN297YH.com.ilmp.app"],
+        "components": [
+          { "/": "/invite/*", "comment": "Family invitation: /invite/#123456 opens the app" }
+        ]
+      }
+    ]
+  }
+}

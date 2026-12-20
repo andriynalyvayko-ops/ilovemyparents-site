@@ -5,7 +5,7 @@
       "heading": "Who we are",
       "body": [
         "I Love My Parents (\"the app\", \"we\") is made by Andrii Nalyvaiko, Lviv, Ukraine. Contact: support@ilovemyparents.app.",
-        "The app helps families know that an older parent is OK each day. It is not a medical device and not an emergency service. In an emergency, call 911 (999 in the UK, 112 in the EU)."
+        "The app helps families know that an older parent is OK each day. It is not a medical device and not an emergency service. In an emergency, call 911 in the US, 999 in the UK, 112 in Europe, or your local emergency number."
       ]
     },
     {
@@ -15,6 +15,7 @@
         "Family members who join from an invitation: the name the family uses for them, how they are related if the family adds it (for example \"brother\") and the kind of device they joined from. They join without an email address or a password and can add an email address later, to sign in again on a new phone.",
         "Parents: the name the family uses for them, an optional phone number added by the family, the time zone of their phone and the kind of device they joined from (for example \"an iPhone\"). Parents do not give an email address or a password.",
         "What the family sees: daily check-ins and their times, pill names, doses and whether each reminder was taken, \"Are you OK?\" messages and answers, help requests and alerts, and who handled them.",
+        "Pill names and doses are health information. In the UK and Europe we ask the family member adding the first pill for explicit consent, and keep the date and who agreed. They are used only for reminders and the family view, never sold or used for ads, and are deleted with the pill or the account.",
         "Photos of pill boxes, if a family member adds one to a pill reminder. They are stored privately and only the family sees them.",
         "To send notifications: a push token for each phone.",
         "To stop people guessing invite codes: the device identifier and IP address of each code entry, kept for one day.",
