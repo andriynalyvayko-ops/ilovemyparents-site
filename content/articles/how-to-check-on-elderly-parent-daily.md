@@ -81,7 +81,7 @@ Sometimes nobody can get there: you live far away, the neighbour is out, and you
 
 - In the US, call the non-emergency number of the local police department and ask for a welfare check. In the UK, call 101 and report a concern for welfare.
 - Give them the details they need: the address, how to get in (where the spare key is), any health conditions and medicines, and when your parent was last heard from.
-- If you believe your parent is in danger right now, for example they called for help and then went silent, call 911 in the US or 999 in the UK.
+- If you believe your parent is in danger right now, for example they called for help and then went silent, call 911 in the US, 999 in the UK or 112 in the EU.
 
 A wellness check is for the rare bad day, not a routine. The daily signal and a local contact are what make it rare.
 

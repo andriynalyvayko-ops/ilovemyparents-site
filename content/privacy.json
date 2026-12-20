@@ -1,11 +1,11 @@
 {
-  "updated": "22 November 2026",
+  "updated": "20 December 2026",
   "sections": [
     {
       "heading": "Who we are",
       "body": [
         "I Love My Parents (\"the app\", \"we\") is made by Andrii Nalyvaiko, Lviv, Ukraine. Contact: support@ilovemyparents.app.",
-        "The app helps families know that an older parent is OK each day. It is not a medical device and not an emergency service. In an emergency, call 911 (999 in the UK)."
+        "The app helps families know that an older parent is OK each day. It is not a medical device and not an emergency service. In an emergency, call 911 (999 in the UK, 112 in the EU)."
       ]
     },
     {
@@ -34,7 +34,8 @@
       "heading": "Who can see it",
       "body": [
         "Only the members of a family see that family's information. A parent can see what the family sees about them in the app (Settings > What your family sees) and can pause alerts.",
-        "Our service providers process data for us only to run the app: Supabase (database and servers, United States), Expo (delivery of notifications), Apple and Google (notifications and payments), RevenueCat (subscription status) and Resend (sign-in emails)."
+        "Our service providers process data for us only to run the app: Supabase (database and servers, United States), Expo (delivery of notifications), Apple and Google (notifications and payments), RevenueCat (subscription status) and Resend (sign-in emails).",
+        "Your information is stored in the United States. For people in the UK, the European Economic Area and Switzerland, the transfer to Supabase is covered by the European Commission's Standard Contractual Clauses and the UK Addendum, which are part of Supabase's data processing agreement."
       ]
     },
     {
