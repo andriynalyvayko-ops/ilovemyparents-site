@@ -20,8 +20,8 @@
         "To send notifications: a push token for each phone.",
         "To stop people guessing invite codes: the device identifier and IP address of each code entry, kept for one day.",
         "Payments: the App Store or Google Play handles payment. We receive the subscription status (plan, trial and renewal dates) through RevenueCat, never card details.",
-        "If a parent chooses \"Do it for me\" on an iPhone, the app asks the phone whether it counted steps today. The step count stays on the phone; we only record that the parent checked in.",
-        "We do not collect location, contacts, your photo library, messages or health data from the phone. The app has no advertising and no analytics tracking, and we do not sell data."
+        "Steps, on a parent's iPhone and only with their permission: the number of steps the phone counted each day and the time it started moving. We keep the daily count so a day can count as OK when the parent forgets to tap, and so the family's weekly summary can show average steps. Only the family sees it, and it is deleted with the account.",
+        "We do not collect location, contacts, your photo library or messages, and apart from the daily step count we read no health data from the phone. The app has no advertising and no analytics tracking, and we do not sell data."
       ]
     },
     {
